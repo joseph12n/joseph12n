@@ -1,29 +1,35 @@
-name: 📊 Regenerar radares
+name: 📊 Regenerar assets
 
-# The radars are the only generated assets that can be rebuilt here: they come
-# from assets/skills.json and the public GitHub API, with no private input. The
-# banner is NOT rebuilt in CI because its source photo is gitignored — that one
-# is rendered locally and committed.
+# Rebuilds everything that can be derived from public data in CI: the whoami
+# card, the skill + language radars and the telemetry panel. The banner is NOT
+# rebuilt here because its source photo is gitignored — that one is rendered
+# locally and committed.
 
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [assets/skills.json, scripts/radar.py, .github/workflows/charts.yml]
+    paths:
+      - assets/skills.json
+      - scripts/radar.py
+      - scripts/whoami/render.py
+      - scripts/telemetry.py
+      - .github/workflows/charts.yml
+      - .github/workflows/commit_assets.sh
   schedule:
-    # The language mix is derived from pushed commits, so refresh it nightly.
+    # The language mix, the telemetry numbers and the contribution heatmap are
+    # derived from live data, so refresh them nightly.
     - cron: "23 5 * * *"
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: charts
   cancel-in-progress: true
 
 jobs:
-  radar:
+  assets:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -34,28 +40,32 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: Tarjeta de terminal (medidores desde el mismo JSON)
+      - name: Tarjeta whoami (medidores desde skills.json)
         run: python scripts/whoami/render.py
 
       - name: Radar de habilidades (desde skills.json)
         run: python scripts/radar.py --data assets/skills.json -o assets/radar --values
 
       - name: Radar de lenguajes (desde la API de GitHub)
-        # Private repos are invisible without a token, which flattens the shape.
-        # GITHUB_TOKEN counts here because it is a PAT in classic projects.
         env:
+          # Private repos are invisible without a token, which flattens the shape.
+          # GITHUB_TOKEN counts here because it is a PAT in classic projects.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           # The title must match the committed SVG byte for byte, or the nightly
-          # run rewrites it and commit_radars.sh commits a diff every time.
+          # run rewrites it and commit_assets.sh commits a diff every time.
           python scripts/radar.py --github joseph12n -o assets/radar-langs \
-            --limit 6 --values --title "joseph12n · language mix"
+            --limit 6 --values --title "joseph12n · language mix" --size 300
+
+      - name: Telemetría (GitHub · npm · SonarCloud)
+        env:
+          # Optional: raises the GitHub API rate limit for the repos count.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/telemetry.py
 
       - name: Publicar los cambios
-        uses: peter-evans/create-or-update-comment@v4
-        with:
-          title-token: ${{ github.run_id }}
-          script: .github/workflows/commit_radars.sh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/workflows/commit_assets.sh
