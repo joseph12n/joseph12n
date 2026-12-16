@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" width="960" height="464" role="img" aria-labelledby="title desc">
+  <title id="title">Joseph Varón — Full Stack Developer</title>
+  <desc id="desc">Terminal card with Joseph's location, mission, current focus, expertise folders and self-assessed skill meters.</desc>
+
+  <!-- window chrome -->
+  <rect width="960" height="464" rx="16" fill="#FFF6EC"/>
+  <rect x="1" y="1" width="958" height="462" rx="15" fill="none" stroke="#EBC9AC"/>
+  <circle cx="34" cy="30" r="6" fill="#C94058"/>
+  <circle cx="56" cy="30" r="6" fill="#B8862B"/>
+  <circle cx="78" cy="30" r="6" fill="#3E8A3E"/>
+  <text x="106" y="36" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">joseph12n@fedora — ~/profile</text>
+  <text x="932" y="36" fill="#A17C61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="end">bash</text>
+  <path d="M20 58H940" stroke="#EBC9AC"/>
+
+  <!-- ================= left panel ================= -->
+  <text x="34" y="92" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="700">❯ whoami</text>
+  <text x="34" y="124" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16">joseph_varon</text>
+  <text x="176" y="124" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16">—</text>
+  <text x="200" y="124" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16">Full Stack Developer</text>
+  <path d="M34 140H606" stroke="#FCEEE0"/>
+  <text x="34" y="168" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">where:</text>
+  <text x="132" y="168" fill="#A8540A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">Bogotá, Colombia</text>
+  <text x="34" y="194" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">mission:</text>
+  <text x="132" y="194" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">productos completos, de la DB a la interfaz</text>
+  <text x="34" y="220" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">now:</text>
+  <text x="132" y="220" fill="#A8540A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">DSH Mobile · Tailscale Serve · agentes MCP</text>
+  <text x="34" y="246" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">focus:</text>
+  <text x="132" y="246" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">IA agéntica · redes privadas · Rust/Tauri</text>
+
+  <text x="34" y="280" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="700">❯ ls expertise/</text>
+  <text x="34" y="304" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">backend/</text>
+  <text x="168" y="304" fill="#3B2415" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">Java · Spring · Kotlin · Go · Rust · POO · DTOs</text>
+  <text x="34" y="326" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">frontend/</text>
+  <text x="168" y="326" fill="#3B2415" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">React · Next.js · TypeScript · Tailwind · Vite</text>
+  <text x="34" y="348" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">mobile/</text>
+  <text x="168" y="348" fill="#3B2415" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">Android · Compose · Expo · React Native · PWA</text>
+  <text x="34" y="370" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">qa/</text>
+  <text x="168" y="370" fill="#3B2415" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">JUnit · Vitest · Cypress · pytest · Sonar · CI</text>
+  <text x="34" y="392" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">ai/</text>
+  <text x="168" y="392" fill="#3B2415" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">MCP · DSH · Gemini · Ollama · agentes</text>
+  <text x="34" y="414" fill="#B23F08" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">infra/</text>
+  <text x="168" y="414" fill="#3B2415" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15">Docker · Tailscale · Vercel · GitHub Actions</text>
+
+  <!-- ================= right panel ================= -->
+  <rect x="626" y="74" width="314" height="330" rx="9" fill="#FCEEE0" stroke="#EBC9AC"/>
+  <text x="648" y="100" fill="#A8540A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" font-weight="700">SKILL METERS</text>
+  <text x="918" y="100" fill="#A17C61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10" text-anchor="end">SELF-ASSESSED · 0–100</text>
+  <path d="M648 112H918" stroke="#EBC9AC"/>
+
+  <text x="648" y="136" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">backend  </text>
+  <text x="744" y="136" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">████████░░</text>
+  <text x="918" y="136" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">78</text>
+
+  <text x="648" y="161" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">frontend </text>
+  <text x="744" y="161" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">███████░░░</text>
+  <text x="918" y="161" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">74</text>
+
+  <text x="648" y="186" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">mobile   </text>
+  <text x="744" y="186" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">███████░░░</text>
+  <text x="918" y="186" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">72</text>
+
+  <text x="648" y="211" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">qa       </text>
+  <text x="744" y="211" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">█████████░</text>
+  <text x="918" y="211" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">86</text>
+
+  <text x="648" y="236" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">data     </text>
+  <text x="744" y="236" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">████████░░</text>
+  <text x="918" y="236" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">78</text>
+
+  <text x="648" y="261" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">ai       </text>
+  <text x="744" y="261" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">███████░░░</text>
+  <text x="918" y="261" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">70</text>
+
+  <text x="648" y="286" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">infra    </text>
+  <text x="744" y="286" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">███████░░░</text>
+  <text x="918" y="286" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">72</text>
+
+  <text x="648" y="311" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">rust     </text>
+  <text x="744" y="311" fill="#C2410C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">██████░░░░</text>
+  <text x="918" y="311" fill="#2A1408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="end">58</text>
+
+  <path d="M648 330H918" stroke="#EBC9AC"/>
+  <text x="648" y="356" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">os</text>
+  <text x="700" y="356" fill="#A8540A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">Fedora</text>
+  <text x="648" y="380" fill="#94603F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">utc</text>
+  <text x="700" y="380" fill="#A8540A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">UTC-5</text>
+  <text x="780" y="380" fill="#A17C61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">· bogota</text>
+
+  <!-- ================= status line ================= -->
+  <path d="M20 436H940" stroke="#EBC9AC"/>
+  <text x="34" y="452" fill="#A17C61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12">status: construyendo DSH Mobile · environment: producción · uptime: aprendiendo a diario</text>
+</svg>

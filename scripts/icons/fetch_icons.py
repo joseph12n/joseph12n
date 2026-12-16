@@ -58,7 +58,17 @@ STACK: list[tuple[str, str, list[tuple[str, tuple[str, ...]]]]] = [
         ("Next.js",     ("skill:nextjs", "simple:nextdotjs")),
         ("TypeScript",  ("skill:typescript", "simple:typescript")),
         ("Tailwind",    ("skill:tailwindcss", "simple:tailwindcss")),
+        ("Vite",        ("skill:vite", "simple:vite")),
         ("Node.js",     ("skill:nodejs", "simple:nodedotjs")),
+    ]),
+    ("mobile_apps", "▸", [
+        ("Android",     ("simple:android", "skill:android")),
+        ("Jetpack Compose", ("simple:jetpackcompose", "skill:jetpackcompose")),
+        ("Expo",        ("simple:expo", "skill:expo")),
+    ]),
+    ("desktop", "◆", [
+        ("Rust",        ("skill:rust", "simple:rust")),
+        ("Tauri",       ("skill:tauri", "simple:tauri")),
     ]),
     ("data_storage", "▣", [
         ("MongoDB",     ("skill:mongodb", "simple:mongodb")),
@@ -74,23 +84,21 @@ STACK: list[tuple[str, str, list[tuple[str, tuple[str, ...]]]]] = [
         ("pytest",      ("simple:pytest", "skill:pytest")),
         ("Qase",        ("simple:qase", "skill:qase")),
     ]),
-    ("mobile_apps", "▸", [
-        ("Android",     ("simple:android", "skill:android")),
-        ("Jetpack Compose", ("simple:jetpackcompose", "skill:jetpackcompose")),
-        ("Expo",        ("simple:expo", "skill:expo")),
-    ]),
     ("ai_agentic", "✦", [
         ("MCP",         ("simple:modelcontextprotocol", "skill:modelcontextprotocol")),
+        ("DeepSeek",    ("simple:deepseek",)),
+        ("Gemini",      ("simple:googlegemini",)),
         ("Ollama",      ("simple:ollama", "skill:ollama")),
         ("OpenCode",    ("simple:opencode", "skill:opencode")),
     ]),
-    ("devops_platform", "⛁", [
+    ("infra_cloud", "☁", [
         ("Docker",         ("skill:docker", "simple:docker")),
         ("GitHub Actions", ("simple:githubactions", "skill:githubactions")),
-    ]),
-    # AWS and Azure are skillicons-only: Simple Icons dropped both brands over
-    # trademark, so those slugs now 404. Keep skill first in the fallback order.
-    ("cloud_platform", "☁", [
+        # Simple Icons has Tailscale; skillicons does not.
+        ("Tailscale",      ("simple:tailscale",)),
+        ("Vercel",         ("skill:vercel", "simple:vercel")),
+        # AWS and Azure are skillicons-only: Simple Icons dropped both brands
+        # over trademark, so those slugs now 404. Keep skill first.
         ("AWS",   ("skill:aws", "simple:amazonaws")),
         ("Azure", ("skill:azure", "simple:microsoftazure")),
     ]),

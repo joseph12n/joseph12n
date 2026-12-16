@@ -157,7 +157,7 @@ def rate(path: Path, axis_labels: str | None, render_to: Path | None) -> None:
         for theme in ("dark", "light"):
             dest = render_to.with_name(f"{render_to.name}-{theme}.svg")
             dest.write_text(render(existing["title"], rated, theme,
-                                   440, 4, True, True), encoding="utf-8")
+                                   DEFAULT_SIZE, 4, True, True), encoding="utf-8")
             print(f"  wrote {dest}")
 
 
@@ -216,7 +216,8 @@ def from_github(user: str, token: str | None, limit: int, exclude: set[str],
 
 
 FONT = "ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
-LBL, VAL, TTL = 13, 11, 15  # font sizes: axis label, axis value, title
+LBL, VAL, TTL = 15, 13, 17  # font sizes: axis label, axis value, title
+DEFAULT_SIZE = 320  # chart diameter; the README displays the SVG at ~560px
 
 
 def ring(radius, n, start=-math.pi / 2):
@@ -239,7 +240,7 @@ def render(title, axes, theme: str, size: int, rings: int, show_values: bool,
     c = THEMES[theme]
     n = len(axes)
     r = size / 2 - 8
-    gap = 20  # how far the labels sit beyond the outer ring
+    gap = 22  # how far the labels sit beyond the outer ring
 
     vals = [max(0.0, min(100.0, v)) for _, v in axes]
     outer = ring(r, n)
@@ -291,7 +292,12 @@ def render(title, axes, theme: str, size: int, rings: int, show_values: bool,
         f'aria-label="{esc(title) or "radar chart"}" font-family="{FONT}">'
     ]
     if c["bg"] != "none":
-        parts.append(f'<rect width="100%" height="100%" fill="{c["bg"]}"/>')
+        # Same rounded, hairline-bordered card language as the whoami and
+        # telemetry panels; the corners stay transparent over either GitHub theme.
+        parts.append(
+            f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" '
+            f'fill="{c["bg"]}" stroke="{c["grid"]}" stroke-opacity="0.6"/>'
+        )
     if title:
         parts.append(
             f'<text x="{W / 2:.1f}" y="{pad + TTL:.0f}" text-anchor="middle" '
@@ -371,7 +377,7 @@ def main(argv=None):
     p.add_argument("-o", "--out", type=Path, default=ROOT / "assets/radar",
                    help="output path WITHOUT extension")
     p.add_argument("--title", help="override the chart title ('' for none)")
-    p.add_argument("--size", type=int, default=440)
+    p.add_argument("--size", type=int, default=DEFAULT_SIZE)
     p.add_argument("--rings", type=int, default=4)
     p.add_argument("--limit", type=int, default=7,
                    help="max axes when using --github")

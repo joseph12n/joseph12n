@@ -1,30 +1,38 @@
 {
-  "title": "Skill Radar",
-  "_comment": "Autoevaluado, 0-100. Editalo con `python scripts/radar.py --rate` (Enter deja el valor actual), o a mano. Con push, el workflow Charts los redibuja.",
+  "title": "joseph12n · skill radar",
+  "_comment": "Autoevaluación (0-100), no una métrica verificable. Editala con `python scripts/radar.py --rate` (Enter deja el valor actual) o a mano. Con push, el workflow Charts redibuja el radar y la tarjeta whoami desde este archivo.",
   "axes": [
     {
-      "label": "Backend (Java/Spring)",
-      "value": 74
-    },
-    {
-      "label": "Frontend (React/Next)",
-      "value": 72
-    },
-    {
-      "label": "QA & Testing",
-      "value": 84
-    },
-    {
-      "label": "Databases",
+      "label": "Backend & APIs",
       "value": 78
     },
     {
-      "label": "Mobile (Kotlin/Expo)",
+      "label": "Frontend & Web",
+      "value": 74
+    },
+    {
+      "label": "Mobile & PWA",
+      "value": 72
+    },
+    {
+      "label": "QA & entrega",
+      "value": 86
+    },
+    {
+      "label": "Datos",
+      "value": 78
+    },
+    {
+      "label": "IA & agentes",
       "value": 70
     },
     {
-      "label": "DevOps & CI/CD",
-      "value": 74
+      "label": "Infra & redes",
+      "value": 72
+    },
+    {
+      "label": "Rust & sistemas",
+      "value": 58
     }
   ]
 }
