@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 444" width="860" height="444" role="img" aria-labelledby="title desc" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
   <title id="title">joseph12n · telemetría del perfil</title>
-  <desc id="desc">Tarjeta de telemetría auto-generada de joseph12n: 1.049 descargas npm en 30 días; Quality Gate OK en SonarCloud (dsh-mobile OK, confIA OK); 92 días activos de 369 con contribuciones; última versión v0.3.2 en npm.</desc>
+  <desc id="desc">Tarjeta de telemetría auto-generada de joseph12n: 1.059 descargas npm en 30 días; Quality Gate OK en SonarCloud (dsh-mobile OK, confIA OK); 92 días activos de 370 con contribuciones; última versión v0.3.2 en npm.</desc>
   <rect width="860" height="444" rx="18" fill="#160C05"/>
   <rect x="1" y="1" width="858" height="442" rx="17" fill="none" stroke="#4A2A15"/>
 
   <!-- cabecera: kicker + timestamp + título -->
   <text x="24" y="34" fill="#A6CFB3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.3">⟳ AUTO-GENERADO</text>
-  <text x="836" y="34" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="end">generado 2026-12-17 · 11:46 UTC</text>
+  <text x="836" y="34" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" text-anchor="end">generado 2026-12-18 · 11:27 UTC</text>
   <rect x="24" y="46" width="3" height="22" rx="1.5" fill="#FF8A2B"/>
   <text x="38" y="66" fill="#FFE0BE" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700">telemetría del perfil</text>
 
   <!-- tiles: npm · sonar · contribuciones · versión -->
   <g>
-    <title>1.049 descargas de @deepseekharness-mobile/companion en los últimos 30 días</title>
+    <title>1.059 descargas de @deepseekharness-mobile/companion en los últimos 30 días</title>
     <rect x="24" y="86" width="214" height="100" rx="12" fill="#1C0F08" stroke="#4A2A15"/>
     <circle cx="221" cy="103" r="5" fill="#A6CFB3" opacity="0.16"/>
     <circle cx="221" cy="103" r="2.2" fill="#A6CFB3"/>
-    <text x="38" y="132" fill="#FFC24A" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="30" font-weight="700">1.049</text>
+    <text x="38" y="132" fill="#FFC24A" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="30" font-weight="700">1.059</text>
     <text x="38" y="155" fill="#FFE0BE" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">descargas npm · 30 días</text>
     <text x="38" y="172" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9">@deepseekharness-mobile/companion</text>
   </g>
@@ -30,7 +30,7 @@
     <text x="262" y="172" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">dsh-mobile + confIA</text>
   </g>
   <g>
-    <title>92 días con contribuciones de 369 en los últimos 12 meses</title>
+    <title>92 días con contribuciones de 370 en los últimos 12 meses</title>
     <rect x="456" y="86" width="186" height="100" rx="12" fill="#1C0F08" stroke="#4A2A15"/>
     <circle cx="625" cy="103" r="5" fill="#A6CFB3" opacity="0.16"/>
     <circle cx="625" cy="103" r="2.2" fill="#A6CFB3"/>
@@ -51,7 +51,7 @@
   <!-- panel de contribuciones: 53 columnas x 7 filas, domingo → sábado -->
   <rect x="24" y="202" width="812" height="189" rx="12" fill="#160C05" stroke="#4A2A15"/>
   <text x="40" y="227" fill="#FFE0BE" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">contribuciones · últimos 12 meses</text>
-  <text x="820" y="227" fill="#A6CFB3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" text-anchor="end">92 días activos · 369 días</text>
+  <text x="820" y="227" fill="#A6CFB3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="600" text-anchor="end">92 días activos · 370 días</text>
   <text x="81" y="250" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5">dic</text>
   <text x="109" y="250" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5">ene</text>
   <text x="179" y="250" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5">feb</text>
@@ -346,6 +346,7 @@
     <rect x="809" y="272" width="11" height="11" rx="2"/>
     <rect x="809" y="286" width="11" height="11" rx="2"/>
     <rect x="809" y="314" width="11" height="11" rx="2"/>
+    <rect x="809" y="328" width="11" height="11" rx="2"/>
   </g>
   <g fill="#4C2711">
     <rect x="193" y="272" width="11" height="11" rx="2"/>
@@ -457,6 +458,6 @@
   <text x="40" y="375" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5">fuente: github.com/users/joseph12n/contributions</text>
 
   <path d="M24 407H836" stroke="#4A2A15"/>
-  <text x="24" y="425" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">⟳ generado 2026-12-17 por workflow nocturno · GitHub · npm · SonarCloud · contribuciones · sin edición manual</text>
+  <text x="24" y="425" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">⟳ generado 2026-12-18 por workflow nocturno · GitHub · npm · SonarCloud · contribuciones · sin edición manual</text>
   <text x="836" y="425" fill="#A8714F" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" text-anchor="end">assets/metrics.json</text>
 </svg>
