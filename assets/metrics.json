@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T12:37:07Z",
+  "generated_at": "2026-12-25T12:23:32Z",
   "npm": {
     "package": "@deepseekharness-mobile/companion",
     "version": "0.3.2",
-    "downloads": 538,
-    "downloads_start": "2026-11-24",
-    "downloads_end": "2026-12-23"
+    "downloads": 536,
+    "downloads_start": "2026-11-25",
+    "downloads_end": "2026-12-24"
   },
   "sonar": {
     "quality_gate": "OK",
@@ -15,10 +15,10 @@
     }
   },
   "contributions": {
-    "total_days": 369,
+    "total_days": 370,
     "active_days": 93,
     "first_date": "2025-12-21",
-    "last_date": "2026-12-24",
+    "last_date": "2026-12-25",
     "days": [
       {"date": "2025-12-21", "level": 0},
       {"date": "2025-12-22", "level": 0},
@@ -388,7 +388,8 @@
       {"date": "2026-12-21", "level": 0},
       {"date": "2026-12-22", "level": 0},
       {"date": "2026-12-23", "level": 0},
-      {"date": "2026-12-24", "level": 0}
+      {"date": "2026-12-24", "level": 0},
+      {"date": "2026-12-25", "level": 0}
     ]
   },
   "repos": 18,
